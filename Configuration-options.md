@@ -15,10 +15,12 @@ Should that not be acceptable to your organization you could either add addition
 
 ## Generating a full configuration
 
+To utilize all modules and generate a configuration that includes the FileDelete events
+
 ```Powershell
     $> git clone https://github.com/olafhartong/sysmon-modular.git
     $> cd sysmon-modular
     $> . .\Merge-SysmonXml.ps1
-    $> Merge-AllSysmonXml -Path ( Get-ChildItem '[0-9]*\*.xml') -AsString | Out-File sysmonconfig.xml
+    $> Merge-AllSysmonXml -Path ( Get-ChildItem '[0-9]*\*.xml') -AsString | Out-File -Encoding utf8 sysmonconfig-with-deletes.xml
 ```
 
