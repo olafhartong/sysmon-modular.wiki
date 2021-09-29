@@ -6,10 +6,10 @@ Keep in mind that because not everything is configured to be logged that his wil
 Should that not be acceptable to your organization you could either add additional include modules for certain event types or make use of the more verbose configuration [sysmonconfig-exclude-only.xml](https://github.com/olafhartong/sysmon-modular/blob/master/sysmonconfig-excludes-only.xml)
 
 ```Powershell
-    $> git clone https://github.com/olafhartong/sysmon-modular.git
-    $> cd sysmon-modular
-    $> . .\Merge-SysmonXml.ps1
-    $> Merge-AllSysmonXml -AsString -BasePath .\  -ExcludeList .\0_custom_configuration\file_delete_modules.txt | Out-File -Encoding utf8 sysmonconfig.xml
+PS git clone https://github.com/olafhartong/sysmon-modular.git
+PS cd sysmon-modular
+PS . .\Merge-SysmonXml.ps1
+PS Merge-AllSysmonXml -AsString -BasePath .\  -ExcludeList .\0_custom_configuration\file_delete_modules.txt | Out-File -Encoding utf8 sysmonconfig.xml
 ```
 
 ## Generating custom configs
