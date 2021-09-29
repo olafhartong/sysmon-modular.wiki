@@ -9,7 +9,7 @@ Should that not be acceptable to your organization you could either add addition
     $> git clone https://github.com/olafhartong/sysmon-modular.git
     $> cd sysmon-modular
     $> . .\Merge-SysmonXml.ps1
-    $> Merge-AllSysmonXml -AsString -VerboseLogging -BasePath .\  -ExcludeList .\0_custom_configuration\file_delete_modules.txt | Out-File -Encoding utf8 sysmonconfig.xml
+    $> Merge-AllSysmonXml -AsString -BasePath .\  -ExcludeList .\0_custom_configuration\file_delete_modules.txt | Out-File -Encoding utf8 sysmonconfig.xml
 ```
 
 ## Generating custom configs
