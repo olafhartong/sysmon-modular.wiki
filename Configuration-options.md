@@ -16,21 +16,21 @@ Merge-AllSysmonXml -AsString -BasePath .\  -ExcludeList .\0_custom_configuration
 
 New Function: Find-RulesInBasePath - takes a base path (i.e. C:\folder\sysmon-modular) and finds all candidate xml rule files based upon regex pattern
 ```Powershell
- PS C:\Users\sysmon\sysmon-modular> Find-RulesInBasePath -BasePath C:\users\sysmon\sysmon-modular\ -OutputRules | Out-File available_modules.txt
+Find-RulesInBasePath -BasePath .\ -OutputRules | Out-File available_modules.txt
 ```
 Merge-AllSysmonXml New Parameters:
 
 -BasePath - finds all candidate xml rule files from a provided path based upon regex pattern and merges them
 ```
-PS C:\Users\sysmon\sysmon-modular> Merge-AllSysmonXml -AsString -BasePath C:\Users\sysmon\sysmon-modular\
+Merge-AllSysmonXml -AsString -BasePath .\
 ```
 -ExcludeList - Combined with -BasePath, takes a list of rules and excludes them from found rules prior to merge
 ```
-PS C:\Users\sysmon\sysmon-modular> Merge-AllSysmonXml -AsString -BasePath C:\Users\sysmon\sysmon-modular\ -ExcludeList C:\users\sysmon\sysmon-modular\exclude_rules.txt
+Merge-AllSysmonXml -AsString -BasePath.\ -ExcludeList .\0_custom_configuration\exclude_rules.txt
 ```
 -IncludeList - Combined with -BasePath, finds all available rules from base path but only merges those defined in a list
 ```
-PS C:\Users\sysmon\sysmon-modular> Merge-AllSysmonXml -AsString -BasePath C:\Users\sysmon\sysmon-modular\ -IncludeList C:\users\sysmon\sysmon-modular\include_rules.txt
+Merge-AllSysmonXml -AsString -BasePath .\ -IncludeList .\0_custom_configuration\include_rules.txt
 ```
 
 This also allows you to add a custom folder like: 100_company_tuning and include custom, environment specific module files there.
