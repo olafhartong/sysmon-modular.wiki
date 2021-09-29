@@ -26,9 +26,10 @@ Merge-AllSysmonXml -AsString -BasePath .\
 ```
 -ExcludeList - Combined with -BasePath, takes a list of rules and excludes them from found rules prior to merge
 
-The base path**_ must be_** the full path
+The BasePath _must be_ the full path, otherwise it will not be incorporated
+
 ```Powershell
-Merge-AllSysmonXml -AsString -BasePath.\ -ExcludeList .\0_custom_configuration\exclude_rules.txt
+Merge-AllSysmonXml -AsString -BasePath C:\sysmon-modular\ -ExcludeList .\0_custom_configuration\exclude_rules.txt
 ```
 -IncludeList - Combined with -BasePath, finds all available rules from base path but only merges those defined in a list
 ```Powershell
