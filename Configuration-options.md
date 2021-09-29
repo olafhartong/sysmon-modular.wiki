@@ -25,6 +25,8 @@ Merge-AllSysmonXml New Parameters:
 Merge-AllSysmonXml -AsString -BasePath .\
 ```
 -ExcludeList - Combined with -BasePath, takes a list of rules and excludes them from found rules prior to merge
+
+The base path**_ must be_** the full path
 ```Powershell
 Merge-AllSysmonXml -AsString -BasePath.\ -ExcludeList .\0_custom_configuration\exclude_rules.txt
 ```
