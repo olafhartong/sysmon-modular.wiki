@@ -21,15 +21,15 @@ Find-RulesInBasePath -BasePath .\ -OutputRules | Out-File available_modules.txt
 Merge-AllSysmonXml New Parameters:
 
 -BasePath - finds all candidate xml rule files from a provided path based upon regex pattern and merges them
-```
+```Powershell
 Merge-AllSysmonXml -AsString -BasePath .\
 ```
 -ExcludeList - Combined with -BasePath, takes a list of rules and excludes them from found rules prior to merge
-```
+```Powershell
 Merge-AllSysmonXml -AsString -BasePath.\ -ExcludeList .\0_custom_configuration\exclude_rules.txt
 ```
 -IncludeList - Combined with -BasePath, finds all available rules from base path but only merges those defined in a list
-```
+```Powershell
 Merge-AllSysmonXml -AsString -BasePath .\ -IncludeList .\0_custom_configuration\include_rules.txt
 ```
 
